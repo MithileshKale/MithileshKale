@@ -34,15 +34,4 @@
 🌐 **Portfolio:** [datascienceportfol.io/kalemithilesh278](https://datascienceportfol.io/kalemithilesh278)  
 
 ---
-
-### 📊 GitHub Stats
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=kalemithilesh278&show_icons=true&theme=radical" />
-  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=kalemithilesh278&theme=radical" />
-</p>
-
----
-
-⭐ **Fun Fact:** *"I automate job searches with Python scripts!"*  
-
 🚀 **Let's build something amazing with data!**
