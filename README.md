@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Mithilesh 👋</h1>
-<h3 align="center">Data Analyst | SQL | Python | Power BI | NLP | Spark </h3>
+<h3 align="center">Data Analyst | SQL | Python | Power BI | Tableau | Excel </h3>
 
 ---
 
