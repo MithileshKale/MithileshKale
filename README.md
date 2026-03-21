@@ -29,8 +29,8 @@
 ---
 
 ### 📬 Connect With Me
-💼 **LinkedIn:** [linkedin.com/in/yourprofile](https://www.linkedin.com/in/mithilesh-kale-full-stack-developer/)  
-📧 **Email:** your.email@example.com  
+💼 **LinkedIn:** [linkedIn](https://www.linkedin.com/in/mithilesh-kale-full-stack-developer/)  
+📧 **Email:** kalemithilesh278@gmail.com
 🌐 **Portfolio:** [datascienceportfol.io/kalemithilesh278](https://datascienceportfol.io/kalemithilesh278)  
 
 ---
